@@ -12,6 +12,10 @@
 
 [Bắt đầu nhanh](#-bắt-đầu-nhanh) · [Endpoint](#-endpoint) · [Cấu hình](#%EF%B8%8F-cấu-hình) · [Tài liệu API](docs/API.md) · [Đóng góp](CONTRIBUTING.md)
 
+<img src="docs/images/swagger.png" alt="Trang /docs của Vietnam Stock API: danh sách endpoint cổ phiếu, chỉ số, danh mục, bấm thử được ngay trên trình duyệt" width="760">
+
+<sub>Chạy <code>docker compose up -d</code>, mở <code>http://localhost:8000/docs</code> là thấy trang này: bấm <b>Try it out</b> để gọi thử từng API.</sub>
+
 </div>
 
 ---
